@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+frontend/.env.*
+dist/
+build/
+**/dist/
+**/build/
+*.log
+backend/test-*.js
+backend/list-*.js
